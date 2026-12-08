@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Information</title>
+</head>
+
+<body>
+
+    <h1>Vardhaman College of Engineering</h1>
+
+    <hr>
+
+    <h2>About Our College</h2>
+
+    <p>
+        Vardhaman College of Engineering is an autonomous
+        engineering institution established in 1999.
+        It is located at Kacharam, Shamshabad, Hyderabad,
+        Telangana, India.
+        The college provides quality technical education
+        and encourages innovation, research and development.
+    </p>
+
+    <h3>College Address</h3>
+
+    <p>
+        Vardhaman College of Engineering,<br>
+        Kacharam, Shamshabad,<br>
+        Hyderabad - 501218,<br>
+        Telangana, India.
+    </p>
+
+    <hr>
+
+    <h2>Departments Available</h2>
+
+    <ol>
+        <li>Computer Science and Engineering</li>
+        <li>Electronics and Communication Engineering</li>
+        <li>Information Technology</li>
+        <li>Artificial Intelligence and Machine Learning</li>
+        <li>Electrical and Electronics Engineering</li>
+        <li>Mechanical Engineering</li>
+        <li>Civil Engineering</li>
+        <li>Management Studies</li>
+    </ol>
+
+    <hr>
+
+    <h2>Campus Facilities</h2>
+
+    <ul>
+        <li>Central Library</li>
+        <li>Computer Laboratories</li>
+        <li>Advanced Engineering Laboratories</li>
+        <li>Smart Classrooms</li>
+        <li>Auditorium</li>
+        <li>Sports and Games Facilities</li>
+        <li>Internet and Wi-Fi Facilities</li>
+        <li>Seminar Halls</li>
+    </ul>
+
+    <hr>
+
+    <h2>Courses Offered Under Departments</h2>
+
+    <ol>
+        <li>Computer Science and Engineering
+            <ul>
+                <li>B.Tech in CSE</li>
+                <li>M.Tech in CSE</li>
+            </ul>
+        </li>
+
+        <li>Electronics and Communication Engineering
+            <ul>
+                <li>B.Tech in ECE</li>
+            </ul>
+        </li>
+
+        <li>Information Technology
+            <ul>
+                <li>B.Tech in IT</li>
+            </ul>
+        </li>
+
+        <li>Artificial Intelligence and Machine Learning
+            <ul>
+                <li>B.Tech in AI and ML</li>
+                <li>B.Tech in CSE (AI and ML)</li>
+            </ul>
+        </li>
+
+        <li>Electrical and Electronics Engineering
+            <ul>
+                <li>B.Tech in EEE</li>
+            </ul>
+        </li>
+
+        <li>Mechanical Engineering
+            <ul>
+                <li>B.Tech in Mechanical Engineering</li>
+            </ul>
+        </li>
+
+        <li>Civil Engineering
+            <ul>
+                <li>B.Tech in Civil Engineering</li>
+            </ul>
+        </li>
+
+        <li>Management Studies
+            <ul>
+                <li>MBA</li>
+            </ul>
+        </li>
+    </ol>
+
+    <hr>
+
+    <h2>Useful Links</h2>
+
+    <p>
+        <a href="https://vardhaman.org/" target="_blank">
+            Visit Official College Website
+        </a>
+    </p>
+
+    <p>
+        <a href="https://vardhaman.org/facilities/" target="_blank">
+            View College Facilities
+        </a>
+    </p>
+
+    <p>
+        <a href="https://academics.vardhaman.org/" target="_blank">
+            View Academic Information
+        </a>
+    </p>
+
+    <hr>
+
+    <h2>Thank You!</h2>
+
+    <p>Welcome to Vardhaman College of Engineering.</p>
+
+</body>
+</html>
